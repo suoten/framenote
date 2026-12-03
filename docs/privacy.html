@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — FrameNote</title>
+    <style>
+      body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #020617; color: #e2e8f0; margin: 0; line-height: 1.7; }
+      .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+      h1 { font-size: 28px; margin-bottom: 8px; }
+      h2 { font-size: 18px; margin-top: 28px; color: #a5b4fc; }
+      p, li { color: #94a3b8; font-size: 15px; }
+      a { color: #818cf8; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Privacy Policy for FrameNote</h1>
+      <p>Last updated: December 2026</p>
+
+      <h2>1. Data Storage</h2>
+      <p>All notes, screenshots, transcripts, API keys, and settings are stored <strong>locally in your browser</strong> using Chrome's <code>chrome.storage.local</code> API. FrameNote does not collect, sell, or track your browsing history.</p>
+
+      <h2>2. Third-Party Services (User-Initiated Only)</h2>
+      <ul>
+        <li><strong>AI Summaries (BYOK):</strong> When you click "Generate AI Chapter Summary", the video transcript is sent directly from your browser to the OpenAI-compatible API endpoint you configured using your own API key.</li>
+        <li><strong>Notion Sync:</strong> When you click "Sync to Notion", your notes are sent directly to the Notion API using the Integration Token you provided.</li>
+        <li><strong>License Verification:</strong> When you activate a Pro license key, the key is verified against Lemon Squeezy or Gumroad's license API.</li>
+      </ul>
+
+      <h2>3. Permissions Used</h2>
+      <ul>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: Used only on YouTube pages to read video metadata, extract captions, and capture video frames when you trigger an action.</li>
+        <li><code>sidePanel</code> &amp; <code>storage</code>: Used to display the note-taking side panel and save your notes locally.</li>
+      </ul>
+
+      <h2>4. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact the developer via the Chrome Web Store support page.</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+name = "framenote-image-host"
+main = "index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+PUBLIC_BASE_URL = "https://your-r2-public-domain.example.com"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "framenote-images"
